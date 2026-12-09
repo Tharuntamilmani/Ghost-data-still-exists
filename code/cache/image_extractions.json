@@ -1,0 +1,109 @@
+{
+  "evidence/images/account_admin_console_20260926.png": [
+    {
+      "system_id": "account_service",
+      "resource_id": "account_5762",
+      "data_category": "USER_PROFILE",
+      "state": "PRESENT",
+      "user_id": "user_11",
+      "name": "Haruka Sato",
+      "email": "haruka.s1838@zoho.com",
+      "phone": "+81 90 7610 2507"
+    }
+  ],
+  "evidence/images/analytics_profile_view_20260713.png": [
+    {
+      "system_id": "analytics_platform",
+      "resource_id": "analytics_7438",
+      "data_category": "ANALYTICS_PROFILE",
+      "state": "IDENTIFIABLE",
+      "user_id": "user_20",
+      "name": "Omar Darwish",
+      "email": "darwish.omar@icloud.com"
+    }
+  ],
+  "evidence/images/backup_restore_console_20260429.png": [
+    {
+      "system_id": "backup_service",
+      "resource_id": "backup_9287",
+      "data_category": "BACKUP_ARCHIVE",
+      "state": "ACTIVE",
+      "email": "areed1433@gmail.com"
+    }
+  ],
+  "evidence/images/connector_management_console_20260807.png": [
+    {
+      "system_id": "integration_service",
+      "resource_id": "data_flow_1121",
+      "data_category": "DATA_FLOW",
+      "state": "ACTIVE",
+      "email": "jain.aditi@gmail.com"
+    },
+    {
+      "system_id": "integration_service",
+      "resource_id": "data_flow_9846",
+      "data_category": "DATA_FLOW",
+      "state": "ACTIVE",
+      "email": "lucia-torres@gmail.com"
+    }
+  ],
+  "evidence/images/customer_export_console_20260618.png": [
+    {
+      "system_id": "export_service",
+      "resource_id": "export_1260",
+      "data_category": "USER_EXPORT",
+      "state": "PRESENT",
+      "email": "ingrid.dahl@outlook.com"
+    }
+  ],
+  "evidence/images/deleted_account_reference_20260310.png": [],
+  "evidence/images/marketing_profile_console.png": [
+    {
+      "system_id": "marketing_service",
+      "resource_id": "marketing_001",
+      "data_category": "MARKETING_PROFILE",
+      "state": "PRESENT",
+      "name": "Soo-jin Park",
+      "email": "sj.park@naver.com",
+      "phone": "+82 10-5837-9451"
+    }
+  ],
+  "evidence/images/object_storage_browser_20260213.png": [],
+  "evidence/images/search_index_inspector_20260901.png": [
+    {
+      "system_id": "search_service",
+      "resource_id": "search_428",
+      "data_category": "SEARCH_INDEX_ENTRY",
+      "state": "PRESENT",
+      "user_id": "user_13",
+      "name": "Gabriel Silva",
+      "email": "g.silva76@gmail.com"
+    },
+    {
+      "system_id": "search_service",
+      "resource_id": "search_1874",
+      "data_category": "SEARCH_INDEX_ENTRY",
+      "state": "PRESENT",
+      "email": "g.silva76.jr@gmail.com"
+    }
+  ],
+  "evidence/images/security_audit_explorer_20260905.png": [
+    {
+      "system_id": "security_service",
+      "resource_id": "audit_record_003",
+      "data_category": "SECURITY_AUDIT_LOG",
+      "state": "PRESENT",
+      "user_id": "user_03"
+    }
+  ],
+  "evidence/images/support_ticket_console_20260524.png": [
+    {
+      "system_id": "support_platform",
+      "resource_id": "support_1034",
+      "data_category": "SUPPORT_MESSAGE",
+      "state": "IDENTIFIABLE",
+      "name": "Kofi Agyeman",
+      "email": "kagyeman8947@fastmail.com"
+    }
+  ]
+}
